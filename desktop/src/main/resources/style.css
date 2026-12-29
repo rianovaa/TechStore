@@ -1,0 +1,8 @@
+.root{-bg:#F8FAFC;-surface:white;-ink:#111827;-fx-background-color:-bg;-fx-font-family:"Inter","Segoe UI";-fx-font-size:14px}
+.root .dark, .root.dark{-bg:#0F172A;-surface:#1E293B;-ink:#E2E8F0;-fx-base:#1E293B;-fx-control-inner-background:#1E293B;-fx-background-color:-bg}
+.label{-fx-text-fill:-ink}.title{-fx-font-size:24px;-fx-font-weight:bold}
+.card{-fx-background-color:-surface;-fx-padding:18 28;-fx-background-radius:10;-fx-font-size:18px}
+.button{-fx-background-color:#3B82F6;-fx-text-fill:white;-fx-background-radius:8;-fx-padding:8 16;-fx-cursor:hand}
+.button:hover{-fx-background-color:#2563EB}.button:focused{-fx-border-color:#93C5FD;-fx-border-radius:8}
+.side{-fx-background-color:#111827;-fx-padding:20 12;-fx-pref-width:180}
+.side .button{-fx-background-color:transparent;-fx-max-width:999;-fx-alignment:center-left}.side .button:hover{-fx-background-color:#1F2937}
